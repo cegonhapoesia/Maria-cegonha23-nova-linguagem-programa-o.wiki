@@ -1,0 +1,4 @@
+![alt](https://camo.githubusercontent.com/de04bbce125e33d3bc7fa4c52d9eb02e7534314bab394a05b3f9a156dedcb2dd/68747470733a2f2f6167656e6461657370697269746162726173696c2e636f6d2e62722f77702d636f6e74656e742f75706c6f6164732f323032312f30322f4d617269612d64652d4e617a6172652e6a7067)<br>
+
+<h2 style="color:green;">Aqui com Deus e o poder da minha fé.<br>Em deus Jesus Maria! Divindade Espiritualidade.<br>Mudamos, simplificamos todo o universo da programação WEB.</h2>
+<h1 style="color:blue;">Criamos uma nova linguagem de programação.<br>MriaCegonha23.<br>Dedicado há sagrada mãe Maria.<br>Para que todos os mais pobres,<br>Crianças com QI,S super avançados perdidas nas ruas, fome, frio e miseria!<br>DE ONDE EU VIM.<br>QUERO DEIXAR A ESSAS CRIANÇAS instrução gratis,<br>igualdade de opurtunidades para todos.<br>Especialmente o meu povo! POBRES.<br><br>Que Deus vos abençoe.<br><br>COPYRIGHT Mcegonha 2025 todos os direitos reservados</h1>
